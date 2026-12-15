@@ -2,594 +2,594 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/AGENTS/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/changes/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/api-internals/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/customizing-apis/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/mcp-and-discovery/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/request-lifecycle/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/rest-api/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/api/whitelisted-methods/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/app-state/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/apps/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/extending-apps/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/fixtures-and-patches/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/hooks/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/building-apps/translations/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/data-model/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/data-model/controllers/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/data-model/doctypes/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/data-model/files/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/data-model/naming/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/database/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/database/database/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/database/query-builder/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/client-api/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/desk-pages/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/form-scripts/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/islands/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/list-view-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/desk-ui/workspaces-sidebar-dock/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/controls/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/date-and-time-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/field-properties/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/layout-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/link-and-select-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/media-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/number-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/table-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/fields/text-fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/low-code-and-ai/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/low-code-and-ai/automation-engine/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/low-code-and-ai/flow-development/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/low-code-and-ai/server-and-client-scripts/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/low-code-and-ai/studio-development/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/operations/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/operations/configuration/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/operations/deployment/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/operations/upgrading/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/output/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/output/email-and-notifications/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/output/print-formats/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/output/reports/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/runtime/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/runtime/background-jobs/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/runtime/caching/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/runtime/realtime/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/runtime/scheduler/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/security/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/security/authentication/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/security/permissions/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/security/security/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/testing-and-performance/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/testing-and-performance/performance/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/testing-and-performance/testing/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/website/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/website/web-forms/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/developer-guide/website/website/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/getting-started/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/getting-started/architecture/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/getting-started/glossary/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/getting-started/installation/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/getting-started/quickstart/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/configuration/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/configuration/cli/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/configuration/hooks/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/configuration/site-config/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/data-model/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/data-model/docfield-properties/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/data-model/doctypes/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/data-model/field-types/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/http/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/http/rest-endpoints/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/form/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/frappe/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/list-and-report-views/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/model-and-db/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/ui-components/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/javascript/utils-and-formatting/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/database/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/document/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/email-files-and-printing/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/frappe/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/jobs-cache-and-realtime/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/permissions-and-sessions/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/query-builder/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/testing/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/reference/python/utils/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/ai-and-app-builder/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/ai-and-app-builder/flow/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/ai-and-app-builder/studio/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/automation/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/automation/automation-flow/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/automation/automation/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/automation/email/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/automation/notifications/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/collaboration/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/desk/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/fields/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/form-view/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/list-view/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/search/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/basics/views/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/customization/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/customization/customize-form/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/customization/workflow/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/data-and-reports/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/data-and-reports/dashboards/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/data-and-reports/data-import-export/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/data-and-reports/printing/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/data-and-reports/reports/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/automation-and-ai-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/desk-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/how-settings-work/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/integration-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/print-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/security-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/system-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/settings/website-settings/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/system-administration/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/system-administration/backups/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/system-administration/logs-and-monitoring/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/users-and-permissions/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/users-and-permissions/permissions/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/users-and-permissions/user-permissions/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/users-and-permissions/users-and-roles/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/website-and-integrations/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/website-and-integrations/integrations/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
     <url>
          <loc>https://www.dptnl.sh/frappe/develop/user-guide/website-and-integrations/website/</loc>
-         <lastmod>2026-11-22</lastmod>
+         <lastmod>2026-12-15</lastmod>
     </url>
 </urlset>

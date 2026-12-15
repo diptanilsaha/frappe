@@ -7117,7 +7117,7 @@
 </tr>
 <tr>
 <td><code>validate_ip_address(user)</code></td>
-<td>Raise <code>AuthenticationError</code> if the request IP does not start with a value in the user's <code>restrict_ip</code>. Skipped for <code>/api/method/frappe.realtime.*</code> and when the 2FA bypass settings apply.</td>
+<td>Raise <code>AuthenticationError</code> if the request IP is not in a network of the user's <code>restrict_ip</code>. Skipped for <code>/api/method/frappe.realtime.*</code> and when the 2FA bypass settings apply.</td>
 </tr>
 <tr>
 <td><code>validate_auth()</code></td>
@@ -7302,6 +7302,10 @@
 <tr>
 <td><code>get_restricted_ip_list()</code></td>
 <td>Return the <code>restrict_ip</code> values as a list, or <code>None</code>.</td>
+</tr>
+<tr>
+<td><code>is_ip_in_restricted_networks(ip: str \| None) -&gt; bool</code></td>
+<td>Return <code>True</code> if the IP address is in a network of <code>restrict_ip</code>. An IPv4-mapped IPv6 address also matches the IPv4 networks. Invalid entries match no address (<code>frappe/utils/ip_network.py</code>).</td>
 </tr>
 <tr>
 <td><code>get_social_login_userid(provider: str)</code></td>

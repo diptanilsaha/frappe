@@ -5644,6 +5644,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#frappeutilsip_network" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe.utils.ip_network
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#frappeutilscaching" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6895,6 +6906,17 @@
     <span class="md-ellipsis">
       
         frappe.utils.nestedset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frappeutilsip_network" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe.utils.ip_network
       
     </span>
   </a>
@@ -8965,6 +8987,34 @@
 <tr>
 <td><code>NestedSetRecursionError</code>, <code>NestedSetMultipleRootsError</code>, <code>NestedSetChildExistsError</code>, <code>NestedSetInvalidMergeError</code></td>
 <td>Subclasses of <code>frappe.ValidationError</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="frappeutilsip_network">frappe.utils.ip_network<a class="headerlink" href="#frappeutilsip_network" title="Permanent link">&para;</a></h2>
+<p>IPv4 and IPv6 networks in CIDR notation, for allowlists such as the <code>restrict_ip</code> field of User. <code>IPNetwork</code> is <code>IPv4Network | IPv6Network</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>validate_ip_networks(entries: Iterable[str]) -&gt; list[IPNetwork]</code></td>
+<td>Parse each entry. A full address is a /32 or /128 network. Raises <code>frappe.ValidationError</code> if an entry is not a valid network, has host bits set, has an IPv6 scope ID, or overlaps another entry.</td>
+</tr>
+<tr>
+<td><code>parse_ip_network(entry: str) -&gt; IPNetwork</code></td>
+<td>Parse one entry. Raises <code>frappe.ValidationError</code> if it is not valid.</td>
+</tr>
+<tr>
+<td><code>get_ip_networks(value: str) -&gt; list[IPNetwork]</code></td>
+<td>Parse a comma-separated value. Invalid entries are left out, so they match no address.</td>
+</tr>
+<tr>
+<td><code>is_ip_in_networks(ip: str \| None, networks: Iterable[IPNetwork]) -&gt; bool</code></td>
+<td><code>True</code> if the IP address is in one of the networks. An IPv4-mapped IPv6 address also matches the IPv4 networks. <code>False</code> for an invalid IP or <code>None</code>.</td>
 </tr>
 </tbody>
 </table>
