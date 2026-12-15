@@ -94,7 +94,7 @@ These fields are in the **Settings** tab, section **Security Settings**:
 | Label | Fieldname | Default | Description |
 |---|---|---|---|
 | Simultaneous Sessions | `simultaneous_sessions` | 2 | Maximum number of sessions at the same time. |
-| Restrict IP | `restrict_ip` | | Allowed IP addresses, separated by commas. Partial addresses such as `111.111.111` are allowed. |
+| Restrict IP | `restrict_ip` | | Allowed IPv4 and IPv6 networks in CIDR notation, separated by commas, such as `10.0.0.0/24, 203.0.113.7/32, 2001:db8::/32`. A single address is saved as `/32` (IPv4) or `/128` (IPv6). Networks must not overlap. |
 | Login After | `login_after` | | The user can log in only after this hour (0-24). |
 | Login Before | `login_before` | | The user can log in only before this hour (0-24). |
 | Bypass Restricted IP Address Check If Two Factor Auth Enabled | `bypass_restrict_ip_check_if_2fa_enabled` | 0 | Lets the user log in from any IP address with two-factor authentication. |

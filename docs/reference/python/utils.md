@@ -659,6 +659,17 @@ Tree DocTypes use the nested set model with `lft`, `rgt` and a parent Link field
 | `validate_loop(doctype, name, lft, rgt)` | Raise `NestedSetRecursionError` if the node is its own ancestor. |
 | `NestedSetRecursionError`, `NestedSetMultipleRootsError`, `NestedSetChildExistsError`, `NestedSetInvalidMergeError` | Subclasses of `frappe.ValidationError`. |
 
+## frappe.utils.ip_network
+
+IPv4 and IPv6 networks in CIDR notation, for allowlists such as the `restrict_ip` field of User. `IPNetwork` is `IPv4Network | IPv6Network`.
+
+| Function | Description |
+|---|---|
+| `validate_ip_networks(entries: Iterable[str]) -> list[IPNetwork]` | Parse each entry. A full address is a /32 or /128 network. Raises `frappe.ValidationError` if an entry is not a valid network, has host bits set, has an IPv6 scope ID, or overlaps another entry. |
+| `parse_ip_network(entry: str) -> IPNetwork` | Parse one entry. Raises `frappe.ValidationError` if it is not valid. |
+| `get_ip_networks(value: str) -> list[IPNetwork]` | Parse a comma-separated value. Invalid entries are left out, so they match no address. |
+| `is_ip_in_networks(ip: str \| None, networks: Iterable[IPNetwork]) -> bool` | `True` if the IP address is in one of the networks. An IPv4-mapped IPv6 address also matches the IPv4 networks. `False` for an invalid IP or `None`. |
+
 ## frappe.utils.caching
 
 For details and Redis cache methods, see [Jobs, Cache and Realtime](jobs-cache-and-realtime.md) and [Caching](../../developer-guide/runtime/caching.md).

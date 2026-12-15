@@ -200,7 +200,7 @@ Reads the sid from `form_dict.sid` or the `sid` cookie. With `resume=True`, load
 | `UNSAFE_HTTP_METHODS` | `frozenset({"POST", "PUT", "DELETE", "PATCH"})` |
 | `get_logged_user()` | Whitelisted (any). Return `frappe.session.user`. |
 | `clear_cookies()` | Clear `frappe.session.sid` and mark the cookies `full_name`, `user_id`, `sid`, `user_image`, `user_lang`, `system_user` for deletion. |
-| `validate_ip_address(user)` | Raise `AuthenticationError` if the request IP does not start with a value in the user's `restrict_ip`. Skipped for `/api/method/frappe.realtime.*` and when the 2FA bypass settings apply. |
+| `validate_ip_address(user)` | Raise `AuthenticationError` if the request IP is not in a network of the user's `restrict_ip`. Skipped for `/api/method/frappe.realtime.*` and when the 2FA bypass settings apply. |
 | `validate_auth()` | Authenticate the request from the `Authorization` header: OAuth bearer token, then API key (`token` or `basic`), then `auth_hooks`. Raises `AuthenticationError` if a two-part header did not log a user in. Checks IP restrictions and reads `X-Frappe-Agent`. |
 | `validate_oauth(authorization_header)` | Set the user from a valid OAuth bearer token. |
 | `validate_auth_via_api_keys(authorization_header)` | Set the user from `token <key>:<secret>` or `basic <base64>`. Raises `InvalidAuthorizationToken` for bad base64. |
@@ -259,6 +259,7 @@ Reads the sid from `form_dict.sid` or the `sid` cookie. With `resume=True`, load
 | `has_desk_access()` | Return the count of the user's roles with `desk_access`. |
 | `get_blocked_modules() -> list` | Return the modules in `block_modules`. |
 | `get_restricted_ip_list()` | Return the `restrict_ip` values as a list, or `None`. |
+| `is_ip_in_restricted_networks(ip: str \| None) -> bool` | Return `True` if the IP address is in a network of `restrict_ip`. An IPv4-mapped IPv6 address also matches the IPv4 networks. Invalid entries match no address (`frappe/utils/ip_network.py`). |
 | `get_social_login_userid(provider: str)` | Return the `userid` for the provider. |
 | `set_social_login_userid(provider, userid, username=None)` | Append a `social_logins` row. Does not save. |
 | `find_by_credentials(user_name, password, validate_password=True)` | Class method. Find the user by email, and by mobile number or username when System Settings allow. |
